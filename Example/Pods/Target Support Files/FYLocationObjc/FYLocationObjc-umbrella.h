@@ -10,6 +10,7 @@
 #endif
 #endif
 
+#import "FYLocationObjc.h"
 
 FOUNDATION_EXPORT double FYLocationObjcVersionNumber;
 FOUNDATION_EXPORT const unsigned char FYLocationObjcVersionString[];
