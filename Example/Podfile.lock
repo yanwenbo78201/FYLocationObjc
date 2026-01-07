@@ -1,0 +1,16 @@
+PODS:
+  - FYLocationObjc (0.1.0)
+
+DEPENDENCIES:
+  - FYLocationObjc (from `../`)
+
+EXTERNAL SOURCES:
+  FYLocationObjc:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  FYLocationObjc: e3ea7726747da9dcd7a41c28214575b01bf760f0
+
+PODFILE CHECKSUM: 01906fb2caa6f5c494580a318fc73f870394baa8
+
+COCOAPODS: 1.16.2

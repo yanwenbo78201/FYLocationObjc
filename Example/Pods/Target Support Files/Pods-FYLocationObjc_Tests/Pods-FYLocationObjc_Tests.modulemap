@@ -1,0 +1,6 @@
+framework module Pods_FYLocationObjc_Tests {
+  umbrella header "Pods-FYLocationObjc_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}
