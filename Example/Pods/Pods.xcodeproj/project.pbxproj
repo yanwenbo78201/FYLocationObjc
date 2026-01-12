@@ -8,20 +8,21 @@
 
 /* Begin PBXBuildFile section */
 		0CC5CE1ABC5FEC98E2DC4B5DDC162788 /* Pods-FYLocationObjc_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = FD090DD2204C6C251399BF3471B96F83 /* Pods-FYLocationObjc_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		0FB42963E630EB8C32362264CB290C81 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		1D9B73C0EE176B86679EF83D367650F9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		1D9B73C0EE176B86679EF83D367650F9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2003667177CA04F5EEB582FD9CDB2807 /* Foundation.framework */; };
 		24B6E365EBFB8FF14139D2F73E1E23A3 /* Pods-FYLocationObjc_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 0ECA801B98399E961F925A647B9F74DC /* Pods-FYLocationObjc_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		61F0F55CD4CB9BD7D41BBC2E1E20F7D7 /* FYLocationObjc-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 4A982C5B8495AD493E7714D752300F56 /* FYLocationObjc-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		68D63EE21A5B3A5A10A2E85CD21ADE17 /* FYLocationObjc.h in Headers */ = {isa = PBXBuildFile; fileRef = 94E075E9399EEFA1E3DCA96D59B16D58 /* FYLocationObjc.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		A752D02940A1F6B072925633A0D3FEF2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		B4A45770185445562F37855A9AFDFCC4 /* FYLocationObjc-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 21EAFBB8CFACB71CC5B2F26C9499B663 /* FYLocationObjc-dummy.m */; };
+		562C9F4B9F93BA8F0540A6A54923ECAE /* FYLocationObjc-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 21EAFBB8CFACB71CC5B2F26C9499B663 /* FYLocationObjc-dummy.m */; };
+		799D8C2E1AB2F31FB61BDCD4169EE39C /* FYLocationObjc.m in Sources */ = {isa = PBXBuildFile; fileRef = AAE56C8A3A2185434D42351F67EFD6E3 /* FYLocationObjc.m */; };
+		7D522889D1A3C0472435463E3A4BCB5E /* FYLocationObjc.h in Headers */ = {isa = PBXBuildFile; fileRef = 94E075E9399EEFA1E3DCA96D59B16D58 /* FYLocationObjc.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		84AB59EFE0D90ADAE932B37460DB230D /* FYLocationObjc-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 4A982C5B8495AD493E7714D752300F56 /* FYLocationObjc-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9C7E8D8933A1831060852D7635ABE8EE /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0EAFCA9048A4494997E7D4E32D9BAE9F /* CoreLocation.framework */; };
+		A752D02940A1F6B072925633A0D3FEF2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2003667177CA04F5EEB582FD9CDB2807 /* Foundation.framework */; };
 		BA64E88035F18FA4B13692F7865411D0 /* Pods-FYLocationObjc_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2CAB590286452D46EBE4A3D035391DB4 /* Pods-FYLocationObjc_Example-dummy.m */; };
 		EE6B38985AB3BEF5B04DC30C71A5958A /* Pods-FYLocationObjc_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 99FA7F666EAFB1DAE29A7B3DC83842D2 /* Pods-FYLocationObjc_Tests-dummy.m */; };
-		F8556F3371165F997205589181957D88 /* FYLocationObjc.m in Sources */ = {isa = PBXBuildFile; fileRef = AAE56C8A3A2185434D42351F67EFD6E3 /* FYLocationObjc.m */; };
+		F874EC4A4BBDABA4C5013B03B29A26E4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2003667177CA04F5EEB582FD9CDB2807 /* Foundation.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		633A383BFA7723422590EC9ED33323D4 /* PBXContainerItemProxy */ = {
+		55E3E36D71682B9DF1A5404AE65CCE75 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -39,33 +40,34 @@
 
 /* Begin PBXFileReference section */
 		0080D94239EF2EA3378958325DE2889B /* Pods-FYLocationObjc_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FYLocationObjc_Example.modulemap"; sourceTree = "<group>"; };
-		064EC16FB7B1A94297B864EDABD3F3DD /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		064EC16FB7B1A94297B864EDABD3F3DD /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		0EAFCA9048A4494997E7D4E32D9BAE9F /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/CoreLocation.framework; sourceTree = DEVELOPER_DIR; };
 		0ECA801B98399E961F925A647B9F74DC /* Pods-FYLocationObjc_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FYLocationObjc_Example-umbrella.h"; sourceTree = "<group>"; };
 		1348D37A97737CE41C03FB4BDBC75599 /* FYLocationObjc-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "FYLocationObjc-Info.plist"; sourceTree = "<group>"; };
 		1C4E5F955CEAD968A6ECF2AC916039FD /* Pods-FYLocationObjc_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FYLocationObjc_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		2003667177CA04F5EEB582FD9CDB2807 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		212D6ADA2171AE193E3EB47BE8B2B131 /* FYLocationObjc-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FYLocationObjc-prefix.pch"; sourceTree = "<group>"; };
 		21EAFBB8CFACB71CC5B2F26C9499B663 /* FYLocationObjc-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "FYLocationObjc-dummy.m"; sourceTree = "<group>"; };
 		2889356A8BCA30CA7653C268F315679A /* Pods-FYLocationObjc_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FYLocationObjc_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
 		2CAB590286452D46EBE4A3D035391DB4 /* Pods-FYLocationObjc_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FYLocationObjc_Example-dummy.m"; sourceTree = "<group>"; };
-		358B1505C913BB62E75DC6DC3C880310 /* Pods_FYLocationObjc_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FYLocationObjc_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		358B1505C913BB62E75DC6DC3C880310 /* Pods-FYLocationObjc_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FYLocationObjc_Example"; path = Pods_FYLocationObjc_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		4A982C5B8495AD493E7714D752300F56 /* FYLocationObjc-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FYLocationObjc-umbrella.h"; sourceTree = "<group>"; };
-		4C9FB1BA8C5F0E8F115FC1501160A257 /* Pods_FYLocationObjc_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FYLocationObjc_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C9FB1BA8C5F0E8F115FC1501160A257 /* Pods-FYLocationObjc_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FYLocationObjc_Tests"; path = Pods_FYLocationObjc_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		6A43E00473ED7C0AB54C2B834C4EB00C /* FYLocationObjc.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = FYLocationObjc.modulemap; sourceTree = "<group>"; };
 		6F0DFD58178A4046C6FF3C288EF031B5 /* Pods-FYLocationObjc_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FYLocationObjc_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		776D988F0863596F629ED7178B87A77D /* FYLocationObjc.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = FYLocationObjc.podspec; sourceTree = "<group>"; tabWidth = 2; };
+		776D988F0863596F629ED7178B87A77D /* FYLocationObjc.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = FYLocationObjc.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		8A1DC58A1D3A2C34131E7C37440ED5C6 /* Pods-FYLocationObjc_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FYLocationObjc_Tests-Info.plist"; sourceTree = "<group>"; };
-		9425D484EFAA1D1C864A3E1341A6D5E2 /* FYLocationObjc.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FYLocationObjc.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9425D484EFAA1D1C864A3E1341A6D5E2 /* FYLocationObjc */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = FYLocationObjc; path = FYLocationObjc.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		94E075E9399EEFA1E3DCA96D59B16D58 /* FYLocationObjc.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FYLocationObjc.h; path = FYLocationObjc/Classes/FYLocationObjc.h; sourceTree = "<group>"; };
 		99FA7F666EAFB1DAE29A7B3DC83842D2 /* Pods-FYLocationObjc_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FYLocationObjc_Tests-dummy.m"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		A176A531D8EF60FE7622039F5CE59DE3 /* Pods-FYLocationObjc_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FYLocationObjc_Example.release.xcconfig"; sourceTree = "<group>"; };
 		A35A72C5133D5F487A17D0A9DC9961C2 /* FYLocationObjc.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FYLocationObjc.debug.xcconfig; sourceTree = "<group>"; };
 		AAE56C8A3A2185434D42351F67EFD6E3 /* FYLocationObjc.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FYLocationObjc.m; path = FYLocationObjc/Classes/FYLocationObjc.m; sourceTree = "<group>"; };
 		AF4DC89F1495A10D25B615BFE46024AE /* FYLocationObjc.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FYLocationObjc.release.xcconfig; sourceTree = "<group>"; };
 		B7CD00C45607BCA205146B96DBCFB745 /* Pods-FYLocationObjc_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FYLocationObjc_Example-Info.plist"; sourceTree = "<group>"; };
 		CA10070B2455DAA78939C0EE3F54474B /* Pods-FYLocationObjc_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FYLocationObjc_Tests.modulemap"; sourceTree = "<group>"; };
-		CB9442461875892F4E91866E7E828762 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		CB9442461875892F4E91866E7E828762 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
 		DE978990147797D957CFCC294201F475 /* Pods-FYLocationObjc_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FYLocationObjc_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		EAF78D156A967B8C5183A542539107F8 /* Pods-FYLocationObjc_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FYLocationObjc_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		EB9FCE53188090CB4F6C133072B6AB54 /* Pods-FYLocationObjc_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FYLocationObjc_Example-acknowledgements.plist"; sourceTree = "<group>"; };
@@ -91,11 +93,12 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		BC434C8EA5EB99B2FF820BBFDFC2E76A /* Frameworks */ = {
+		385E1ABF2EDB1073547EF9F8B29A5D7D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0FB42963E630EB8C32362264CB290C81 /* Foundation.framework in Frameworks */,
+				9C7E8D8933A1831060852D7635ABE8EE /* CoreLocation.framework in Frameworks */,
+				F874EC4A4BBDABA4C5013B03B29A26E4 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -129,6 +132,14 @@
 			);
 			name = "Pods-FYLocationObjc_Example";
 			path = "Target Support Files/Pods-FYLocationObjc_Example";
+			sourceTree = "<group>";
+		};
+		1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9196D96EDB75D27B0C8DC6922B707C74 /* iOS */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		3383E17A3D86CF278E5350A403543A66 /* Support Files */ = {
@@ -171,12 +182,21 @@
 			path = "Target Support Files/Pods-FYLocationObjc_Tests";
 			sourceTree = "<group>";
 		};
+		9196D96EDB75D27B0C8DC6922B707C74 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				0EAFCA9048A4494997E7D4E32D9BAE9F /* CoreLocation.framework */,
+				2003667177CA04F5EEB582FD9CDB2807 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		932F25E2BA189A55945A023C8BD200A2 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9425D484EFAA1D1C864A3E1341A6D5E2 /* FYLocationObjc.framework */,
-				358B1505C913BB62E75DC6DC3C880310 /* Pods_FYLocationObjc_Example.framework */,
-				4C9FB1BA8C5F0E8F115FC1501160A257 /* Pods_FYLocationObjc_Tests.framework */,
+				9425D484EFAA1D1C864A3E1341A6D5E2 /* FYLocationObjc */,
+				358B1505C913BB62E75DC6DC3C880310 /* Pods-FYLocationObjc_Example */,
+				4C9FB1BA8C5F0E8F115FC1501160A257 /* Pods-FYLocationObjc_Tests */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -186,18 +206,10 @@
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
 				EC6C2C4ABAA7D2EF4E9F867B03F75D20 /* Development Pods */,
-				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */,
 				932F25E2BA189A55945A023C8BD200A2 /* Products */,
 				444026D71AB46B33B5A3B16063F061F4 /* Targets Support Files */,
 			);
-			sourceTree = "<group>";
-		};
-		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		E30D9820EF6A46356577D0951B330C26 /* Pod */ = {
@@ -208,14 +220,6 @@
 				CB9442461875892F4E91866E7E828762 /* README.md */,
 			);
 			name = Pod;
-			sourceTree = "<group>";
-		};
-		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
-			);
-			name = iOS;
 			sourceTree = "<group>";
 		};
 		EC6C2C4ABAA7D2EF4E9F867B03F75D20 /* Development Pods */ = {
@@ -229,6 +233,15 @@
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
+		6A8C752E138371D09E2656290F690B0A /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D522889D1A3C0472435463E3A4BCB5E /* FYLocationObjc.h in Headers */,
+				84AB59EFE0D90ADAE932B37460DB230D /* FYLocationObjc-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9C95F343AABA4E5236F2CDEC13FF202B /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
@@ -242,15 +255,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				24B6E365EBFB8FF14139D2F73E1E23A3 /* Pods-FYLocationObjc_Example-umbrella.h in Headers */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		B6282CE8ADB9F4B8D1AF63B893652767 /* Headers */ = {
-			isa = PBXHeadersBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				68D63EE21A5B3A5A10A2E85CD21ADE17 /* FYLocationObjc.h in Headers */,
-				61F0F55CD4CB9BD7D41BBC2E1E20F7D7 /* FYLocationObjc-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -269,21 +273,21 @@
 			buildRules = (
 			);
 			dependencies = (
-				046E9F8BA00E52B63ADAC187A39E3E7A /* PBXTargetDependency */,
+				E884E8B264D95059685F9D73B035C24D /* PBXTargetDependency */,
 			);
 			name = "Pods-FYLocationObjc_Tests";
 			productName = Pods_FYLocationObjc_Tests;
-			productReference = 4C9FB1BA8C5F0E8F115FC1501160A257 /* Pods_FYLocationObjc_Tests.framework */;
+			productReference = 4C9FB1BA8C5F0E8F115FC1501160A257 /* Pods-FYLocationObjc_Tests */;
 			productType = "com.apple.product-type.framework";
 		};
 		854981F0ED3681026E6E961DAFE9FFBD /* FYLocationObjc */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 909915961CA64FDC4BABC07FF9F13492 /* Build configuration list for PBXNativeTarget "FYLocationObjc" */;
+			buildConfigurationList = 50B51A6ADAAB820116839FD44CAB9DED /* Build configuration list for PBXNativeTarget "FYLocationObjc" */;
 			buildPhases = (
-				B6282CE8ADB9F4B8D1AF63B893652767 /* Headers */,
-				70E2D7229ADB23B531857AB14B297D68 /* Sources */,
-				BC434C8EA5EB99B2FF820BBFDFC2E76A /* Frameworks */,
-				2D3B3B717A6D6E65A612A7D87EFFA509 /* Resources */,
+				6A8C752E138371D09E2656290F690B0A /* Headers */,
+				692D3CE5273616C154F7E36A56C0A03C /* Sources */,
+				385E1ABF2EDB1073547EF9F8B29A5D7D /* Frameworks */,
+				BB076EAC5D574C417DE2D53AC46736E3 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -291,7 +295,7 @@
 			);
 			name = FYLocationObjc;
 			productName = FYLocationObjc;
-			productReference = 9425D484EFAA1D1C864A3E1341A6D5E2 /* FYLocationObjc.framework */;
+			productReference = 9425D484EFAA1D1C864A3E1341A6D5E2 /* FYLocationObjc */;
 			productType = "com.apple.product-type.framework";
 		};
 		95BD7351111B87E7FC9FAEFBE9EE255F /* Pods-FYLocationObjc_Example */ = {
@@ -310,7 +314,7 @@
 			);
 			name = "Pods-FYLocationObjc_Example";
 			productName = Pods_FYLocationObjc_Example;
-			productReference = 358B1505C913BB62E75DC6DC3C880310 /* Pods_FYLocationObjc_Example.framework */;
+			productReference = 358B1505C913BB62E75DC6DC3C880310 /* Pods-FYLocationObjc_Example */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -331,6 +335,8 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = 932F25E2BA189A55945A023C8BD200A2 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -343,13 +349,6 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2D3B3B717A6D6E65A612A7D87EFFA509 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		71B9B5417429A6157E032852F47CCB3E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -358,6 +357,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		B7ACFB218C432CE56C929517625F2A37 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB076EAC5D574C417DE2D53AC46736E3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -375,12 +381,12 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		70E2D7229ADB23B531857AB14B297D68 /* Sources */ = {
+		692D3CE5273616C154F7E36A56C0A03C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F8556F3371165F997205589181957D88 /* FYLocationObjc.m in Sources */,
-				B4A45770185445562F37855A9AFDFCC4 /* FYLocationObjc-dummy.m in Sources */,
+				799D8C2E1AB2F31FB61BDCD4169EE39C /* FYLocationObjc.m in Sources */,
+				562C9F4B9F93BA8F0540A6A54923ECAE /* FYLocationObjc-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -395,21 +401,92 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		046E9F8BA00E52B63ADAC187A39E3E7A /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "Pods-FYLocationObjc_Example";
-			target = 95BD7351111B87E7FC9FAEFBE9EE255F /* Pods-FYLocationObjc_Example */;
-			targetProxy = 633A383BFA7723422590EC9ED33323D4 /* PBXContainerItemProxy */;
-		};
 		9B5DB3ADC08EC7287A9CD4812AECB07D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = FYLocationObjc;
 			target = 854981F0ED3681026E6E961DAFE9FFBD /* FYLocationObjc */;
 			targetProxy = 91BEDF688609E496CB209E84A2574916 /* PBXContainerItemProxy */;
 		};
+		E884E8B264D95059685F9D73B035C24D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-FYLocationObjc_Example";
+			target = 95BD7351111B87E7FC9FAEFBE9EE255F /* Pods-FYLocationObjc_Example */;
+			targetProxy = 55E3E36D71682B9DF1A5404AE65CCE75 /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		5D732BECD48697F75ACBCD4A06A83DB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF4DC89F1495A10D25B615BFE46024AE /* FYLocationObjc.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/FYLocationObjc/FYLocationObjc-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/FYLocationObjc/FYLocationObjc-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/FYLocationObjc/FYLocationObjc.modulemap";
+				PRODUCT_MODULE_NAME = FYLocationObjc;
+				PRODUCT_NAME = FYLocationObjc;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		5FF6B7B3AEB3CDF8FCD83DBFCD94702C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A35A72C5133D5F487A17D0A9DC9961C2 /* FYLocationObjc.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/FYLocationObjc/FYLocationObjc-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/FYLocationObjc/FYLocationObjc-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/FYLocationObjc/FYLocationObjc.modulemap";
+				PRODUCT_MODULE_NAME = FYLocationObjc;
+				PRODUCT_NAME = FYLocationObjc;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
 		739A69E4F27B048EEF2113D565D9F485 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 6F0DFD58178A4046C6FF3C288EF031B5 /* Pods-FYLocationObjc_Tests.debug.xcconfig */;
@@ -500,7 +577,8 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};
@@ -535,42 +613,6 @@
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		A0A81784A2DEC27D815FB5E102CDF0FD /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = AF4DC89F1495A10D25B615BFE46024AE /* FYLocationObjc.release.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/FYLocationObjc/FYLocationObjc-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/FYLocationObjc/FYLocationObjc-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/FYLocationObjc/FYLocationObjc.modulemap";
-				PRODUCT_MODULE_NAME = FYLocationObjc;
-				PRODUCT_NAME = FYLocationObjc;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -715,41 +757,6 @@
 			};
 			name = Debug;
 		};
-		F6F367E02D0467CFFBC078B674C10A79 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = A35A72C5133D5F487A17D0A9DC9961C2 /* FYLocationObjc.debug.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/FYLocationObjc/FYLocationObjc-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/FYLocationObjc/FYLocationObjc-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/FYLocationObjc/FYLocationObjc.modulemap";
-				PRODUCT_MODULE_NAME = FYLocationObjc;
-				PRODUCT_NAME = FYLocationObjc;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -758,6 +765,15 @@
 			buildConfigurations = (
 				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
 				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		50B51A6ADAAB820116839FD44CAB9DED /* Build configuration list for PBXNativeTarget "FYLocationObjc" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5FF6B7B3AEB3CDF8FCD83DBFCD94702C /* Debug */,
+				5D732BECD48697F75ACBCD4A06A83DB1 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -776,15 +792,6 @@
 			buildConfigurations = (
 				739A69E4F27B048EEF2113D565D9F485 /* Debug */,
 				8519B1447A117E8A825944EAE909075B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		909915961CA64FDC4BABC07FF9F13492 /* Build configuration list for PBXNativeTarget "FYLocationObjc" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				F6F367E02D0467CFFBC078B674C10A79 /* Debug */,
-				A0A81784A2DEC27D815FB5E102CDF0FD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

@@ -1,5 +1,5 @@
 PODS:
-  - FYLocationObjc (0.1.0)
+  - FYLocationObjc (0.1.1)
 
 DEPENDENCIES:
   - FYLocationObjc (from `../`)
@@ -9,7 +9,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  FYLocationObjc: e3ea7726747da9dcd7a41c28214575b01bf760f0
+  FYLocationObjc: d3279f1e5e029fc30919f8798a3c3b4d0c00aba0
 
 PODFILE CHECKSUM: 01906fb2caa6f5c494580a318fc73f870394baa8
 
